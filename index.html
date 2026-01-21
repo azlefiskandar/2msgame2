@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Factory Frenzy - ESL Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="game-title">🍕 FOOD FACTORY FRENZY 🍕</h1>
+            <p class="subtitle">The Countable vs Uncountable Challenge</p>
+        </header>
+
+        <div id="intro-screen" class="screen active">
+            <div class="intro-content">
+                <h2>The Hook</h2>
+                <div class="script-box">
+                    <p><strong>Teacher:</strong> "Welcome to the Food Factory! You're all workers in the world's fastest food processing plant. Your job is simple but CRITICAL: when I show you a food item, you must decide instantly—is it COUNTABLE or UNCOUNTABLE?"</p>
+                    <p><strong>Teacher:</strong> "If it's COUNTABLE (like apples, bananas, cookies), you BOX IT UP! [Demonstrate: Make boxing motions with your hands, like packing items into boxes] You can count them, so they go in boxes!"</p>
+                    <p><strong>Teacher:</strong> "If it's UNCOUNTABLE (like milk, rice, water), you POUR IT! [Demonstrate: Make pouring motions with your hands, like pouring from a container] You can't count it, so it flows like liquid!"</p>
+                    <p><strong>Teacher:</strong> "Ready? Let's see who can keep up with the factory's speed! 🏭⚡"</p>
+                </div>
+                
+                <div class="instructions">
+                    <h3>How to Play</h3>
+                    <ol>
+                        <li><strong>Stand up!</strong> Everyone gets ready in their space.</li>
+                        <li>When a food word appears, <strong>react instantly</strong> with your gesture!</li>
+                        <li><strong>COUNTABLE = BOX IT</strong> 🤲 (Boxing/packing motion with both hands)</li>
+                        <li><strong>UNCOUNTABLE = POUR IT</strong> 🫗 (Pouring motion with one or both hands)</li>
+                        <li>Keep going until the factory stops!</li>
+                    </ol>
+                </div>
+
+                <div class="twist-box">
+                    <h3>🎯 The Twist</h3>
+                    <p>Halfway through, the factory speeds up! Words appear <strong>FASTER</strong>, and you must react even quicker. Plus, if you make a mistake, you have to do a <strong>quick "factory dance"</strong> (3 seconds of silly moves) before rejoining!</p>
+                </div>
+
+                <button id="start-btn" class="btn-primary">START THE FACTORY! 🚀</button>
+            </div>
+        </div>
+
+        <div id="game-screen" class="screen">
+            <div class="game-header">
+                <div class="score-board">
+                    <span id="round-counter">Round: 1</span>
+                    <span id="timer">⏱️ 0s</span>
+                </div>
+                <button id="pause-btn" class="btn-secondary">⏸️ Pause</button>
+            </div>
+
+            <div class="word-display">
+                <div id="word-container">
+                    <div id="word-text">Ready?</div>
+                    <div id="gesture-hint"></div>
+                </div>
+            </div>
+
+            <div class="gesture-guide">
+                <div class="gesture-box">
+                    <div class="gesture-icon">🤲</div>
+                    <p>BOX IT<br><small>(Countable)</small></p>
+                </div>
+                <div class="gesture-box">
+                    <div class="gesture-icon">🫗</div>
+                    <p>POUR IT<br><small>(Uncountable)</small></p>
+                </div>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress-fill"></div>
+            </div>
+
+            <div id="twist-alert" class="twist-alert hidden">
+                <h2>⚡ SPEED BOOST! ⚡</h2>
+                <p>The factory is speeding up! React faster!</p>
+            </div>
+        </div>
+
+        <div id="end-screen" class="screen">
+            <div class="end-content">
+                <h2>🏆 Factory Complete! 🏆</h2>
+                <p class="final-message">Great job, workers! You processed all the food items!</p>
+                <div class="stats">
+                    <p>Total Items: <span id="total-items">0</span></p>
+                    <p>Time: <span id="final-time">0</span> seconds</p>
+                </div>
+                <button id="restart-btn" class="btn-primary">Play Again! 🔄</button>
+                <button id="word-list-btn" class="btn-secondary">View Word List 📋</button>
+            </div>
+        </div>
+
+        <div id="word-list-screen" class="screen">
+            <div class="word-list-content">
+                <h2>📋 Word List</h2>
+                <div class="word-categories">
+                    <div class="category">
+                        <h3>🤲 COUNTABLE (Box It!)</h3>
+                        <ul id="countable-list"></ul>
+                    </div>
+                    <div class="category">
+                        <h3>🫗 UNCOUNTABLE (Pour It!)</h3>
+                        <ul id="uncountable-list"></ul>
+                    </div>
+                </div>
+                <button id="back-btn" class="btn-primary">← Back to Game</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
